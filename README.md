@@ -7,7 +7,7 @@
 > **Official implementation of:**
 > *"FB-ACMCSP: A Filter-Bank Adaptive Multi-Class Common Spatial Pattern Framework
 > for Cross-Subject Motor Imagery EEG Classification"*
-> [Authors] — [Journal Name], Under Review, 2025.
+> Fouad CHOUAG, Abdallah KHABABA — [Journal Name], Under Review, 2026.
 
 ---
 
@@ -51,6 +51,7 @@ FB-ACMCSP/
 ├── run_all.py                        # Run all experiments (LOSO + CV5)
 │
 ├── data/
+|   ├── bbci2a                        # data set bbci competition IV 2a must be here
 │   ├── loader.py                     # EEG data loader with EA preprocessing
 │   └── README_data.md                # Dataset download instructions
 │
@@ -74,14 +75,11 @@ FB-ACMCSP/
 │   └── run_fbacmcsp_cv5.py           # Proposed method — CV5
 │
 ├── results/
-│   ├── fb_acmcsp_loso.csv            # LOSO results (all methods)
-│   └── fb_acmcsp_cv5_metrics.csv     # CV5 results (all methods)
+│   ├── *_loso.csv            # LOSO results (all methods)
+│   └── *_cv5_metrics.csv     # CV5 results (all methods)
 │
-└── figures/
-    └── reproduce_figures.py          # Reproduces all paper figures
-```
 
----
+```
 
 ## Installation
 
@@ -140,14 +138,6 @@ Testing on A03 ... Accuracy: 0.6042
 ...
 Mean LOSO: 0.4128   Std: 0.1693
 ```
-
-### Reproduce all paper figures
-
-```bash
-python figures/reproduce_figures.py
-```
-
----
 
 ## Key Implementation Details
 
@@ -222,9 +212,9 @@ If you use this code in your research, please cite:
 @article{[AuthorLastName]2025fbacmcsp,
   title     = {FB-ACMCSP: A Filter-Bank Adaptive Multi-Class Common Spatial
                Pattern Framework for Cross-Subject Motor Imagery EEG Classification},
-  author    = {[Authors]},
+  author    = {Fouad CHOUAG, Abdallah KHABABA},
   journal   = {[Journal Name]},
-  year      = {2025},
+  year      = {2026},
   note      = {Under Review}
 }
 ```
@@ -268,3 +258,4 @@ See [LICENSE](LICENSE) for details.
 
 For questions or issues, please open a GitHub Issue or contact:
 fouad.chouag@univ-setif.dz
+amfouad.chouag@gmail.com
